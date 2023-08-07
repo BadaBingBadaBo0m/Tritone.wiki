@@ -1,5 +1,6 @@
 ### Main page
-![spotify layout](https://github.com/BadaBingBadaBo0m/Riffify/assets/104036250/02d5175a-9c37-41da-8e92-3bef0081a46d)
+![spotify layout](https://github.com/BadaBingBadaBo0m/Riffify/assets/104036250/903884ce-0611-4872-bdf1-19da8d920fae)
 
 ### Single ablum / playlist / liked songs
-![album layout](https://github.com/BadaBingBadaBo0m/Riffify/assets/104036250/0d575a30-10f6-485d-b3d0-000436a14990)
+![album layout](https://github.com/BadaBingBadaBo0m/Riffify/assets/104036250/dd901dce-0b5e-4cbd-a83b-7ddef38117ea)
+
