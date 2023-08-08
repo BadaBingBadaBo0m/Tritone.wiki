@@ -11,4 +11,7 @@
 ![loginWireframe](https://github.com/BadaBingBadaBo0m/Riffify/assets/104036250/45025f26-c4aa-45fb-8079-61e6ff4219a1)
 
 ### Album form
-![createAlbumwireframe](https://github.com/BadaBingBadaBo0m/Riffify/assets/104036250/a75b9d6a-eb13-4e68-8117-4f52216e4265)
+![createAlbumwireframe](https://github.com/BadaBingBadaBo0m/Riffify/assets/104036250/d218a9bf-6b97-470b-a69d-52a64f48c42f)
+
+### Song form
+![newsongWireframe](https://github.com/BadaBingBadaBo0m/Riffify/assets/104036250/29e71dd3-1c28-4780-83ea-d75f6f91c75a)
