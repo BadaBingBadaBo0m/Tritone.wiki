@@ -8,6 +8,8 @@ As a user on Riffify I want to have a user-friendly and efficient streaming tool
 2. As a user, I can easily access a vast library of songs and albums, giving me a wide selection of music to enjoy.
 3. As a user, I can create and manage playlists, enabling me to organize my favorite songs and create a custom collection for different moods and occasions.
 4. As a user, I can play songs and control the playback (pause, play and skip) smoothly for a seamless listening experience.
+5. As a user, I can create albums, adding a title, cover art, and a description to showcase a collection of songs I have created.
+6. As a user, I can add songs to existing albums, providing an opportunity to curate and present music in a cohesive manner.
 ### Additional Considerations:
 The platform should have a clean and intuitive user interface for an enjoyable user experience.
 Security measures should be implemented to safeguard user data and privacy.
